@@ -11,6 +11,9 @@ You should now be able to use PygameZero.
 # Training Module Overview
 This training module is to teach students the simple fundamentals of Pygame Zero with an original version of the popular existing game 'Whack a Mole'. Pygame Zero is a simplified version of the Pygame api, and is well suited for beginners or teachers teaching game design. Since Python is easy to install through VsCode, we will be using that IDE. You will need to install this zip file with pre created 'images' and 'sounds' folders, we will be using them for the game.
 
+Mole image, hit sound and background music
+[pygameZero (4).zip](https://github.com/user-attachments/files/17593661/pygameZero.4.zip)
+
 # Learning Objectives
 * Students will learn how to import PygameZero into their code
 * Learn simple core concepts that make a game
