@@ -28,6 +28,9 @@ With pgzero installed you must now import it into your code, as well as some bui
 > import pgzrun
 import random
 import sys 
+```python
+def hello_world():
+    print("Hello, world!")
 
 
 # Introduction to the Pygame Zero Library
