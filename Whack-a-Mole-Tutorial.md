@@ -1,4 +1,4 @@
-# Pre - Reqs
+> # Pre - Reqs
 In order to use PygameZero you need - 
 
 
@@ -25,9 +25,9 @@ Mole image, hit sound and background music -
 
 With pgzero installed you must now import it into your code, as well as some built in imports for the game.
 
-`import pgzrun`
-`import random`
-`import sys `
+> import pgzrun
+import random
+import sys 
 
 
 # Introduction to the Pygame Zero Library
