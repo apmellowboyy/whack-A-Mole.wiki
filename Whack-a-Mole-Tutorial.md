@@ -12,6 +12,6 @@ You should now be able to use PygameZero.
 
 With pgzero installed you must now import it into your code, as well as some built in imports for the game.
 
-`import pgzrun
-import random
-import sys `
+`import pgzrun`
+`import random`
+`import sys `
