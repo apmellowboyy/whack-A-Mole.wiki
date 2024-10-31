@@ -1,4 +1,4 @@
-# Pre - Reqs
+``# Pre - Reqs
 In order to use PygameZero you need - 
 
 
@@ -12,8 +12,6 @@ You should now be able to use PygameZero.
 
 With pgzero installed you must now import it into your code, as well as some built in imports for the game.
 
-*
-import pgzrun
+`import pgzrun
 import random
-import sys 
-* 
+import sys `
