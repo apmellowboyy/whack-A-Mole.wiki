@@ -28,3 +28,4 @@ With pgzero installed you must now import it into your code, as well as some bui
 
 
 # Introduction to the Pygame Zero Library
+Pygame Zero is a python library that is used to create games without boilerplate.
