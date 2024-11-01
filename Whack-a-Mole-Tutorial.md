@@ -25,13 +25,13 @@ Mole image, hit sound and background music -
 
 With pgzero installed you must now import it into your code, as well as some built in imports for the game.
 
-```python
-def hello_world():
-    print("Hello, world!")
+<div style="width: 60%; margin: 0 auto;">
+
 
 import pgzrun
 import random
 import sys
+</div>
 
 
 # Introduction to the Pygame Zero Library
