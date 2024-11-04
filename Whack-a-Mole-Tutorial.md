@@ -17,10 +17,17 @@ Mole image, hit sound and background music -
 [pygameZero (4).zip](https://github.com/user-attachments/files/17593661/pygameZero.4.zip)
 
 # Learning Objectives
-* Students will learn how to import PygameZero into their code
-* Learn simple core concepts that make a game
-* Create simple yet amazing games with the api!
-* Guided to valuable learning resources
+* Students will learn how to import PygameZero into their code.
+* Learn simple core concepts that make a game.
+* Create simple yet amazing games with the api.
+* Guided to valuable learning resources.
+
+# Let's Go
+
+Extract the installed pygameZero folder and create a .py file inside. Do not put the file in 'images' or 'sounds'.
+
+
+![Screenshot 2024-11-04 094215](https://github.com/user-attachments/assets/be739fdd-3e27-4e41-ad0a-cbfc165390ef)
 
 
 # Important imports
@@ -33,8 +40,56 @@ import random
 import sys
 
 ```
+* pgzrun - Pygame zero api.
+* random - Built into Python, will be used for the moles location.
+* sys - Built into Python, will be used to close game upon time limit.
 
 
+# Variables 
+We're going to need to give the game values, or the variables.
+```
+WIDTH = 800
+HEIGHT = 600
+moleSpawn = 55
+timer = 30
+score = 0
+frame_count = 0
+```
+* WIDTH and HEIGHT gives the game its window.
+* moleSpawn is the speed the mole changes position in the window.
+* Timer counts down from 30 seconds.
+* Score tracks your clicks from 0.
+* frame_count will allow the mole to respawn 
+
+
+# Actors
+
+Now we need a mole to click and a background the suites the occasion. 
+
+```
+grass = Actor('grass.png')
+mole = Actor('mole.png')
+mole.visible = False
+```
+Actors are entities in your game, and works best with pngs. We have grass being the background and the mole being a cartoon mole. These images were resized using online tools, recommended for ease.
+
+mole.visible allows the mole to appear and respawn throughout gameplay.
+
+# Draw
+
+Now we need to make everything appear using the draw function.
+
+```
+def draw():
+    screen.fill((255, 255, 255)) 
+
+    grass.draw() 
+    mole.draw()
+    
+    screen.draw.text(f"Score: {score}", (10, 10), color="black")
+    screen.draw.text(f"WHACK-A-MOLE!", (320, 10), color="black")
+    screen.draw.text(f"Time: {timer}", (700, 10), color="black") 
+```
 # Introduction to the Pygame Zero Library
 Pygame Zero is a python library that is used to create games without boilerplate.
 
