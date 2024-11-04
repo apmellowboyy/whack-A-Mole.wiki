@@ -2,9 +2,11 @@
 In order to use PygameZero you need - 
 
 
-* Visual Studio 2022 or VsCode 
+* Visual Studio 2022 or VsCode
+* Python installed
 * Python extension installed
 * Within a command terminal input 'python -m pip install pgzero'
+* Optional - For extra measure input 'python -m pip install pygame' (This will install all of pygame, pyZero comes with)
 
 You should now be able to use PygameZero.
 
@@ -25,13 +27,12 @@ Mole image, hit sound and background music -
 
 With pgzero installed you must now import it into your code, as well as some built in imports for the game.
 
-<div style="width: 60%; margin: 0 auto;">
-
-
+```python
 import pgzrun
 import random
 import sys
-</div>
+
+```
 
 
 # Introduction to the Pygame Zero Library
