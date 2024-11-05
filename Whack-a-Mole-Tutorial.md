@@ -128,6 +128,19 @@ def update():
         end_game()
 ```
 
+# Mouse Down
+Now let’s add a point to our score when we click on the mole!
+First, call the built-in on_mouse_down() function with a pos parameter. Pos is the position we clicked, and Pygame Zero knows its value.Then, we specify that the score variable is global. Inside the if statement, we compare the position we clicked and the current position of our mole. If they match, we add one point to our score, and make our mole invisible.
+
+```python
+def on_mouse_down(pos):
+    global score
+    if mole.collidepoint(pos):
+        score += 1
+        mole.visible = False
+```
+
+
 # Introduction to the Pygame Zero Library
 Pygame Zero is a python library that is used to create games without boilerplate.
 
