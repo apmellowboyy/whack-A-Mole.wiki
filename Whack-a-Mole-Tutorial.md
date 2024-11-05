@@ -145,7 +145,7 @@ def on_mouse_down(pos):
 #Run the app
 Finally, add pgzrun.go() to the end of the code, and save everything. When you click on the triangular Run button, it should open the Pygame Zero Game software window and run your app!
 
-'''python
+```python
 pgzrun.go()
 ```
 
