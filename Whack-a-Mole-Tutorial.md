@@ -145,6 +145,7 @@ def on_mouse_down(pos):
     if mole.collidepoint(pos):
         score += 1
         mole.visible = False
+        sounds.eep.play()
 ```
 
 # End the game
