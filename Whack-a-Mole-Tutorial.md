@@ -168,6 +168,8 @@ Finally, add pgzrun.go() to the end of the code, and save everything. When you c
 ```python
 pgzrun.go()
 ```
+![Screenshot 2024-11-05 165251](https://github.com/user-attachments/assets/1857d9d1-a9bf-4723-948b-b39ac6d41647)
+
 # Finale 
 
 With all said and done here is the full code. Have fun whacking moles!
