@@ -141,6 +141,18 @@ def on_mouse_down(pos):
 ```
 
 # End the game
+Now we need to end the game when time’s up.
+First, we display the text that includes the player’s score. Then we call the built-in sys.exit() function to end the game.
+
+```python
+def end_game():
+    print("_____________________________")
+    print("")
+    print(f"You got a score of {score}!")
+    print("")
+    print("_____________________________")
+    sys.exit()
+```
 
 # Run the app
 Finally, add pgzrun.go() to the end of the code, and save everything. When you click on the triangular Run button, it should open the Pygame Zero Game software window and run your app!
