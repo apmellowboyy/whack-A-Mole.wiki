@@ -65,6 +65,13 @@ frame_count = 0
 * Score tracks your clicks from 0.
 * frame_count will allow the mole to respawn 
 
+# Music
+
+Add this for the background music to play
+
+```
+sounds.music.play()
+```
 
 # Actors
 
