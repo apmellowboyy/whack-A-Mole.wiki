@@ -140,6 +140,14 @@ def on_mouse_down(pos):
         mole.visible = False
 ```
 
+#End the game
+
+#Run the app
+Finally, add pgzrun.go() to the end of the code, and save everything. When you click on the triangular Run button, it should open the Pygame Zero Game software window and run your app!
+
+'''python
+pgzrun.go()
+```
 
 # Introduction to the Pygame Zero Library
 Pygame Zero is a python library that is used to create games without boilerplate.
