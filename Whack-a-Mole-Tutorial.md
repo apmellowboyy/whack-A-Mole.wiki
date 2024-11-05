@@ -148,7 +148,87 @@ Finally, add pgzrun.go() to the end of the code, and save everything. When you c
 ```python
 pgzrun.go()
 ```
+# Finale 
 
+With all said and done here is the full code. Have fun whacking moles!
+```
+import pgzrun
+import random
+import sys 
+import pygame
+
+# WIDTH, HEIGHT AND SPAWN RATE FOR THE MOLE
+WIDTH = 800
+HEIGHT = 600
+moleSpawn = 55
+timer = 45
+score = 0
+frame_count = 0
+
+
+sounds.music.play()
+
+
+grass = Actor('grass.png')
+mole = Actor('mole.png')
+mole.visible = False
+
+
+def draw():
+    screen.fill((255, 255, 255)) 
+
+    grass.draw() 
+    mole.draw()
+    
+    screen.draw.text(f"Score: {score}", (10, 10), color="black")
+    screen.draw.text(f"WHACK-A-MOLE!", (320, 10), color="black")
+    screen.draw.text(f"Time: {timer}", (700, 10), color="black") 
+
+def update():
+    #GLOBAL BRINGS IN THE FRAME RATE AND THE TIMER VARIABLES FROM OUTSIDE THE FUNCTION
+    global frame_count, timer
+
+
+  #ADDS 1 EVERY FRAME
+    frame_count += 1
+#IF THE FRAME COUNT HITS 60 (usually one second) THE TIMER DECREASES BY ONE
+#THIS HAPPENS EVERY SECOND TILL THE GAMES OVER
+    if frame_count % 60 == 0:  
+        if timer > 0:
+            timer -= 1
+    
+    
+    if frame_count % moleSpawn==0:
+        #if not mole.visible:
+            mole.x = random.randint(50, WIDTH - 50)
+            mole.y = random.randint(50, HEIGHT - 50)
+            mole.visible = True
+        #else:
+         #   mole.visible = False
+#IF THE TIMER HITS 0 IT USES THE END GAME FUNCTION WE'LL TALK ABOUT NEXT STEP
+    if timer == 0:
+        end_game()
+#THIS FUNCTION IS CALLED WHEN THE TIMER REACHES 0 
+#A COUPLE BASIC PRINTS ARE USED FOR SPACING AS WELL AS DISPLAYING USER SCORE 
+#IN THE CONSOLE
+def end_game():
+    print("_____________________________")
+    print("")
+    print(f"You got a score of {score}!")
+    print("")
+    print("_____________________________")
+    sys.exit()  
+#THIS IS THE MOUSE CLICKS, IF THE MOUSE IS CLICKED WHERE THE
+#MOLE IS THE PLAYERS SCORE GOES UP BY 1
+def on_mouse_down(pos):
+    global score
+    if mole.collidepoint(pos):
+        score += 1
+        
+        sounds.eep.play()
+
+pgzrun.go()
+```
 # Introduction to the Pygame Zero Library
 Pygame Zero is a python library that is used to create games without boilerplate.
 
