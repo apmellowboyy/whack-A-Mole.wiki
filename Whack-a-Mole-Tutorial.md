@@ -14,7 +14,11 @@ You should now be able to use PygameZero.
 This training module is to teach students the simple fundamentals of Pygame Zero with an original version of the popular existing game 'Whack a Mole'. Pygame Zero is a simplified version of the Pygame api, and is well suited for beginners or teachers teaching game design. Since Python is easy to install through VsCode, we will be using that IDE. You will need to install this zip file with pre created 'images' and 'sounds' folders, we will be using them for the game.
 
 Mole image, hit sound and background music -
-[pygameZero (4).zip](https://github.com/user-attachments/files/17593661/pygameZero.4.zip)
+* [pygameZero (4).zip](https://github.com/user-attachments/files/17593661/pygameZero.4.zip)
+
+![image](https://github.com/user-attachments/assets/cd5e6d34-8076-44fb-b2a2-342eb02b555c)
+![image](https://github.com/user-attachments/assets/11c15f28-049a-4cfa-9371-65178f972b34)
+
 
 # Learning Objectives
 * Students will learn how to import PygameZero into their code.
@@ -90,6 +94,40 @@ def draw():
     screen.draw.text(f"WHACK-A-MOLE!", (320, 10), color="black")
     screen.draw.text(f"Time: {timer}", (700, 10), color="black") 
 ```
+* Screen draws white, but is covered by grass.draw() and its image.
+* mole.draw() displays the cartoon mole.
+* screen.draw.text displays various texts on screen for a HUD (Heads up display)
+
+# Update
+'def update' is required for all pyZero games to work properly. It updates the game and can handle score, lives, basically anything that can be updated. Since this snippets slightly longer we will explain in comments.
+
+```
+def update():
+    #GLOBAL BRINGS IN THE FRAME RATE AND THE TIMER VARIABLES FROM OUTSIDE THE FUNCTION
+    global frame_count, timer
+
+
+  #ADDS 1 EVERY FRAME
+    frame_count += 1
+#IF THE FRAME COUNT HITS 60 (usually one second) THE TIMER DECREASES BY ONE
+#THIS HAPPENS EVERY SECOND TILL THE GAMES OVER
+    if frame_count % 60 == 0:  
+        if timer > 0:
+            timer -= 1
+
+    #THIS DETERMINES WHERE THE MOLE WILL SPAWN USING RANDOM WITH 'mole.x' AND 'mole.y'
+    if frame_count % moleSpawn == 0:
+        #if not mole.visible:
+            mole.x = random.randint(50, WIDTH - 50)
+            mole.y = random.randint(50, HEIGHT - 50)
+            mole.visible = True
+        #else:
+         #   mole.visible = False
+#IF THE TIMER HITS 0 IT USES THE END GAME FUNCTION WE'LL TALK ABOUT NEXT STEP
+    if timer == 0:
+        end_game()
+```
+
 # Introduction to the Pygame Zero Library
 Pygame Zero is a python library that is used to create games without boilerplate.
 
