@@ -261,3 +261,7 @@ pgzrun.go()
 # Pygame Zero Quiz Assessment
 Here's a link to take a quiz assessment:
 [https://forms.gle/Gh2RhjEkk83e7zHn8](https://forms.gle/Gh2RhjEkk83e7zHn8)
+
+# Summary
+
+Today we walked through the fundamentals of Pygame Zero, creating a version of whack a mole. With these tools you can create anything your hearts desire. For further education on the topic visit https://pygame-zero.readthedocs.io/en/stable/ for more documentation. Happy coding!
