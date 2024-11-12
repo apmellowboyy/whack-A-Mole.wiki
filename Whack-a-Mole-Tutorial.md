@@ -257,4 +257,6 @@ def on_mouse_down(pos):
 pgzrun.go()
 ```
 
-
+# Pygame Zero Quiz Assessment
+Here's a link to take a quiz assessment:
+[https://forms.gle/Gh2RhjEkk83e7zHn8](https://forms.gle/Gh2RhjEkk83e7zHn8)
