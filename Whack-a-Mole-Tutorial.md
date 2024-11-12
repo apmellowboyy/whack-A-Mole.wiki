@@ -19,6 +19,7 @@ This training module is to teach students the simple fundamentals of Pygame Zero
 
 
 * [pygameZero (4).zip](https://github.com/user-attachments/files/17593661/pygameZero.4.zip)
+* [pygameZero.zip](https://github.com/user-attachments/files/17563506/pygameZero.2.zip)
 
 ![image](https://github.com/user-attachments/assets/cd5e6d34-8076-44fb-b2a2-342eb02b555c)
 ![image](https://github.com/user-attachments/assets/11c15f28-049a-4cfa-9371-65178f972b34)
