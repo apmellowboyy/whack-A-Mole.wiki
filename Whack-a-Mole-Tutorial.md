@@ -25,9 +25,10 @@ This training module is to teach students the simple fundamentals of Pygame Zero
 
 
 # Learning Objectives
-* Students will learn how to import PygameZero into their code.
-* Learn simple core concepts that make a game.
-* Create simple yet amazing games with the api.
+* Students will learn how to properly install pygame Zero. (or Pygame)
+* How to draw a game window and background.
+* How to insert Actors (or images) into the game.
+* How to move an Actor to random areas of the game window. 
 * Guided to valuable learning resources.
 
 # Introduction to the Pygame Zero Library
