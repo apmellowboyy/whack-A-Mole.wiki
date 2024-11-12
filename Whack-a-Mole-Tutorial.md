@@ -19,14 +19,13 @@ This training module is to teach students the simple fundamentals of Pygame Zero
 
 
 * [pygameZero (4).zip](https://github.com/user-attachments/files/17593661/pygameZero.4.zip)
-* [pygameZero.zip](https://github.com/user-attachments/files/17563506/pygameZero.2.zip)
 
 ![image](https://github.com/user-attachments/assets/cd5e6d34-8076-44fb-b2a2-342eb02b555c)
 ![image](https://github.com/user-attachments/assets/11c15f28-049a-4cfa-9371-65178f972b34)
 
 
 # Learning Objectives
-* Students will learn how to properly install pygame Zero. (or Pygame)
+* How to properly install pygame Zero. (or Pygame)
 * How to draw a game window and background.
 * How to insert Actors (or images) into the game.
 * How to move an Actor to random areas of the game window. 
@@ -57,7 +56,7 @@ import sys
 
 # Variables 
 We're going to need to give the game values, or the variables.
-```
+```python
 WIDTH = 800
 HEIGHT = 600
 moleSpawn = 55
@@ -75,7 +74,7 @@ frame_count = 0
 
 Add this for the background music to play
 
-```
+```python
 sounds.music.play()
 ```
 
@@ -83,7 +82,7 @@ sounds.music.play()
 
 Now we need a mole to click and a background the suites the occasion. 
 
-```
+```python
 grass = Actor('grass.png')
 mole = Actor('mole.png')
 mole.visible = False
@@ -96,7 +95,7 @@ mole.visible allows the mole to appear and respawn throughout gameplay.
 
 Now we need to make everything appear using the draw function.
 
-```
+```python
 def draw():
     screen.fill((255, 255, 255)) 
 
@@ -114,7 +113,7 @@ def draw():
 # Update
 'def update' is required for all pyZero games to work properly. It updates the game and can handle score, lives, basically anything that can be updated. Since this snippets slightly longer we will explain in comments.
 
-```
+```python
 def update():
     #GLOBAL BRINGS IN THE FRAME RATE AND THE TIMER VARIABLES FROM OUTSIDE THE FUNCTION
     global frame_count, timer
@@ -179,7 +178,7 @@ pgzrun.go()
 # Finale 
 
 With all said and done here is the full code. Have fun whacking moles!
-```
+```python
 import pgzrun
 import random
 import sys 
