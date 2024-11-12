@@ -31,9 +31,6 @@ This training module is to teach students the simple fundamentals of Pygame Zero
 * How to move an Actor to random areas of the game window. 
 * Guided to valuable learning resources.
 
-# Introduction to the Pygame Zero Library
-Pygame Zero is a python library that is used to create games without boilerplate.
-
 # Let's Go
 
 Extract the installed pygameZero folder and create a .py file inside. Do not put the file in 'images' or 'sounds'.
