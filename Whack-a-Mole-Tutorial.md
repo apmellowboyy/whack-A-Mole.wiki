@@ -2,14 +2,19 @@
 
 ![80135573](https://github.com/user-attachments/assets/1e0162f8-5619-4851-8bad-54f7b79e93ea)
 
-Pygame is a game development api for Python created in 2000 by developer Pete Shinner. Pygame is built from the 'Simple DirectMedia Layer (SDL)' which is a library with audio and graphical capabilities. The api has a cult like following, with many games posted by developers on their website.
+Pygame is a game development api for Python created in 2000 by developer Pete Shinner. Pygame is built from the 'Simple DirectMedia Layer (SDL)' which is a library with audio and graphical capabilities. The api has a cult like following, with many games posted by developers on their website. 
+
+Ways to play Pygames -
+* 1.) Download source code and run in an IDE
+* 2 a.) Input "python -m pip install (gameTitle)" to download. (*NO PARENTHESIS*)
+* 2 b.) Input "python -m (gameTitle) to run. (*AGAIN NO PARENTHESIS*)
+
 
 Pygame Catalogue - https://www.pygame.org/tags/all
 
 
 
 ![imageedit_14_4386175832](https://github.com/user-attachments/assets/6e94919e-046b-410e-84b4-ddb2f19a01d2)
-![imageedit_12_6309923549](https://github.com/user-attachments/assets/0adb1e5f-9f4a-4743-b1f8-442415f07911)
 ![imageedit_10_9640102503](https://github.com/user-attachments/assets/bc1a45f8-f156-40fd-a424-c27650c4e157)
 
 
