@@ -1,6 +1,5 @@
 # PyZero Introduction
-Pygame Zero (PyZero) is a simplified version of the Pygame development api, aimed at being as beginner friendly as possible. PyZero is used with Python, and can be used to create simple yet entertaining games without boilerplate.
-![pygame](https://github.com/user-attachments/assets/dd8b5628-fa77-4157-af3f-502da728410b)
+Pygame Zero (PyZero) is a simplified version of the Pygame development api, aimed at being as beginner friendly as possible. PyZero is used with Python, and can be used to create simple yet entertaining games without boilerplate. It is 
 
 # Pre - Reqs
 In order to use PygameZero you need - 
