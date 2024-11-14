@@ -10,14 +10,17 @@ Ways to play Pygames -
 * 2 b.) Input "python -m (gameTitle) to run. (*AGAIN NO PARENTHESIS*)
 
 
-Pygame Catalogue - https://www.pygame.org/tags/all
 
 
+Stunt Cat:
 
-![imageedit_14_4386175832](https://github.com/user-attachments/assets/6e94919e-046b-410e-84b4-ddb2f19a01d2)
+```
+python -m pip install stuntcat
+python -m stuntcat
+```
 ![imageedit_10_9640102503](https://github.com/user-attachments/assets/bc1a45f8-f156-40fd-a424-c27650c4e157)
 
-
+Pygame Catalogue - https://www.pygame.org/tags/all
 # PyZero Introduction
 
 ![pygamezero1](https://github.com/user-attachments/assets/1d757ce2-b3da-47d6-995d-b9724a32c8b8)
