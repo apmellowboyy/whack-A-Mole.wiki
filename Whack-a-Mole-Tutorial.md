@@ -212,25 +212,20 @@ With all said and done here is the full code. Have fun whacking moles!
 ```python
 import pgzrun
 import random
-import sys 
-import pygame
+import sys
 
-# WIDTH, HEIGHT AND SPAWN RATE FOR THE MOLE
 WIDTH = 800
 HEIGHT = 600
-moleSpawn = 55
-timer = 45
+moleSpawn = 60
+timer = 30
 score = 0
 frame_count = 0
 
-
 sounds.music.play()
-
 
 grass = Actor('grass.png')
 mole = Actor('mole.png')
 mole.visible = False
-
 
 def draw():
     screen.fill((255, 255, 255)) 
@@ -241,7 +236,6 @@ def draw():
     screen.draw.text(f"Score: {score}", (10, 10), color="black")
     screen.draw.text(f"WHACK-A-MOLE!", (320, 10), color="black")
     screen.draw.text(f"Time: {timer}", (700, 10), color="black") 
-
 def update():
     #GLOBAL BRINGS IN THE FRAME RATE AND THE TIMER VARIABLES FROM OUTSIDE THE FUNCTION
     global frame_count, timer
@@ -254,9 +248,9 @@ def update():
     if frame_count % 60 == 0:  
         if timer > 0:
             timer -= 1
-    
-    
-    if frame_count % moleSpawn==0:
+
+    #THIS DETERMINES WHERE THE MOLE WILL SPAWN USING RANDOM WITH 'mole.x' AND 'mole.y'
+    if frame_count % moleSpawn == 0:
         #if not mole.visible:
             mole.x = random.randint(50, WIDTH - 50)
             mole.y = random.randint(50, HEIGHT - 50)
@@ -266,26 +260,22 @@ def update():
 #IF THE TIMER HITS 0 IT USES THE END GAME FUNCTION WE'LL TALK ABOUT NEXT STEP
     if timer == 0:
         end_game()
-#THIS FUNCTION IS CALLED WHEN THE TIMER REACHES 0 
-#A COUPLE BASIC PRINTS ARE USED FOR SPACING AS WELL AS DISPLAYING USER SCORE 
-#IN THE CONSOLE
+def on_mouse_down(pos):
+    global score
+    if mole.collidepoint(pos):
+        score += 1
+        mole.visible = False
+        sounds.eep.play()
+        
 def end_game():
     print("_____________________________")
     print("")
     print(f"You got a score of {score}!")
     print("")
     print("_____________________________")
-    sys.exit()  
-#THIS IS THE MOUSE CLICKS, IF THE MOUSE IS CLICKED WHERE THE
-#MOLE IS THE PLAYERS SCORE GOES UP BY 1
-def on_mouse_down(pos):
-    global score
-    if mole.collidepoint(pos):
-        score += 1
-        
-        sounds.eep.play()
-
+    sys.exit()
 pgzrun.go()
+
 ```
 
 # Pygame Zero Quiz Assessment
