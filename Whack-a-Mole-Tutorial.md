@@ -91,7 +91,7 @@ We're going to need to give the game values, or the variables.
 ```python
 WIDTH = 800
 HEIGHT = 600
-moleSpawn = 55
+moleSpawn = 60
 timer = 30
 score = 0
 frame_count = 0
